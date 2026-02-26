@@ -1,0 +1,6 @@
+[submodule "SysSentinel-Client"]
+	path = SysSentinel-Client
+	url = https://github.com/ribeiro-boll/SysSentinel-Client.git
+[submodule "SysSentinel-Server"]
+	path = SysSentinel-Server
+	url = https://github.com/ribeiro-boll/SysSentinel-Server.git
